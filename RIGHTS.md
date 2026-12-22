@@ -7,3 +7,7 @@ SmartXY / Vanda are identified in the buyer materials as creators and rights hol
 Use the permissions stated in each document. This repository does not add a blanket open-source or Creative Commons licence, transfer trademarks, or grant unstated rights to source designs, customer information or third-party materials. A GitHub public repository's platform viewing and forking functions are separate from additional reuse permissions.
 
 For further use or questions, contact Vanda through https://aiglasses.technology/.
+
+## Scoped open-source grant: AI Wearable Engineering Toolkit
+
+The original new files in `toolkit/`, `.github/workflows/toolkit-ci.yml`, `.github/ISSUE_TEMPLATE/toolkit-bug.md` and `.github/pull_request_template.md` are licensed under [Apache License 2.0](toolkit/LICENSE); see [NOTICE](toolkit/NOTICE). This is not a repository-wide relicense. Historical SmartXY publications, concept images, marks, existing planning templates, and other pre-existing material outside that scope retain their existing rights and notices. No rights to proprietary designs, customer information, third-party SDKs or trademarks are granted.

@@ -1,0 +1,20 @@
+{
+  "currency": "USD",
+  "components": [
+    {
+      "name": "synthetic compute",
+      "quantity": 1,
+      "unit_cost": 12
+    },
+    {
+      "name": "synthetic acoustic",
+      "quantity": 2,
+      "unit_cost": 3
+    }
+  ],
+  "assembly_per_attempt": 5,
+  "packaging_per_saleable": 2,
+  "yield_fraction": 0.92,
+  "nre": 10000,
+  "saleable_units": 5000
+}
