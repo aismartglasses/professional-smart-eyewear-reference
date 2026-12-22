@@ -4,6 +4,23 @@ Engineering references and buyer resources, curated by Vanda, a co-founder of Sm
 
 **[Visit Vanda's personal website](https://aiglasses.technology/)** for commentary, public work and contact options.
 
+## AI Wearable Engineering Toolkit (open-source code)
+
+[![Toolkit CI](https://github.com/aismartglasses/professional-smart-eyewear-reference/actions/workflows/toolkit-ci.yml/badge.svg)](https://github.com/aismartglasses/professional-smart-eyewear-reference/actions/workflows/toolkit-ci.yml)
+
+Version 0.1.0 introduces original, runnable, vendor-neutral Python engineering tools for AI smart eyewear and wearables: battery runtime estimates, BOM/yield/NRE estimates, latency percentiles, and SDK acceptance evidence gates. Python 3.10+; standard library only at runtime. No physical device or private SDK required.
+
+```sh
+git clone https://github.com/aismartglasses/professional-smart-eyewear-reference.git
+cd professional-smart-eyewear-reference/toolkit
+python -m wearable_toolkit battery examples/battery.json
+python -m unittest discover -s tests -v
+```
+
+[Quick start and all commands](toolkit/README.md) · [Model assumptions](toolkit/MODELS.md) · [Apache-2.0 license](toolkit/LICENSE) · [Contribution guide](toolkit/CONTRIBUTING.md) · [Roadmap](toolkit/ROADMAP.md)
+
+All shipped inputs are synthetic. Estimates and declared acceptance evidence are not hardware measurements or certifications. The scoped license applies only to the new toolkit and its supporting CI and issue/PR templates. The historical reference publications and templates below retain their existing rights.
+
 ## Choose a document
 
 | Document | Edition | Download |

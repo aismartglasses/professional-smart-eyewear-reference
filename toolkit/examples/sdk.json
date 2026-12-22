@@ -1,0 +1,29 @@
+{
+  "context": {
+    "run_id": "synthetic-001",
+    "device": "synthetic-device",
+    "firmware": "demo-1",
+    "sdk_version": "demo-1",
+    "workload": "capture and reconnect"
+  },
+  "checks": [
+    {
+      "id": "pairing",
+      "required": true,
+      "status": "pass",
+      "evidence": "synthetic fixture; not a measured result"
+    },
+    {
+      "id": "reconnect",
+      "required": true,
+      "status": "not_tested",
+      "evidence": ""
+    },
+    {
+      "id": "export",
+      "required": false,
+      "status": "blocked",
+      "evidence": "synthetic fixture"
+    }
+  ]
+}

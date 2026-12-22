@@ -1,0 +1,17 @@
+{
+  "capacity_mah": 200,
+  "nominal_voltage_v": 3.85,
+  "usable_fraction": 0.85,
+  "states": [
+    {
+      "name": "idle",
+      "power_mw": 15,
+      "duty_cycle": 0.75
+    },
+    {
+      "name": "active",
+      "power_mw": 300,
+      "duty_cycle": 0.25
+    }
+  ]
+}
