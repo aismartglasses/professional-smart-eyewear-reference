@@ -1,6 +1,10 @@
 # Professional Smart Eyewear
 
-Engineering references and buyer resources, curated by Vanda, a co-founder of SmartXY.
+Engineering references and buyer resources curated by **Vanda Zhao**.
+
+**Vanda Zhao | Global Product Partnerships, AI Devices | CNCE**
+
+For current ODM and joint development inquiries, contact [vanda.zhao@chino-e.com](mailto:vanda.zhao@chino-e.com).
 
 **[Visit Vanda's personal website](https://aiglasses.technology/)** for commentary, public work and contact options.
 
@@ -39,7 +43,7 @@ Read the conditions beside each finding. Hypothetical calculations are not measu
 
 ## Attribution and version history
 
-Original publications: **SmartXY**. Repository curation and personal commentary: **Vanda**. Vanda's affiliation with SmartXY is disclosed; this collection is not an independent third-party review.
+**SmartXY** published the original Engineering Reference, Buyer Decision Guide and visual briefing. **Vanda Zhao** worked at SmartXY until October 2026 and curates this collection in a personal capacity. Her commentary reflects that prior involvement. The original publications predate her role at CNCE.
 
 Engineering Reference 1.2 supersedes the technical conclusions in Engineering Certified Smart Eyewear 1.1. Buyer Decision Guide 1.4 is its separate buyer companion. Distribution copies prepared 12 September 2026. This preparation date does not assert an earlier external publication date.
 
